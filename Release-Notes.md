@@ -3,6 +3,14 @@
 Every full release, newest first. Download the zip from the release's page.
 This page is generated from the GitHub releases; do not edit it here.
 
+## [v5.0.3](https://github.com/hammerknife404/solo-dm/releases/tag/v5.0.3) · 2026-12-13
+
+**Merged**
+
+- Wiki Release Notes page, generated on every release ([#8](https://github.com/hammerknife404/solo-dm/pull/8))
+
+[Full diff](https://github.com/hammerknife404/solo-dm/compare/v5.0.2...v5.0.3)
+
 ## [v5.0.2](https://github.com/hammerknife404/solo-dm/releases/tag/v5.0.2) · 2026-12-13
 
 **Fixes**
