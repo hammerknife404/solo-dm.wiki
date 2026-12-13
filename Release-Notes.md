@@ -3,6 +3,26 @@
 Every full release, newest first. Download the zip from the release's page.
 This page is generated from the GitHub releases; do not edit it here.
 
+## [v5.4.0](https://github.com/hammerknife404/solo-dm/releases/tag/v5.4.0) · 2026-12-13
+
+**New**
+
+- **Exhaustion 4 halves your HP maximum.** Reaching level 4 lowers HP above the new maximum, and healing, Hit Dice and level-ups stop there. A long rest lowers exhaustion before restoring HP, so resting from 5 to 4 leaves you at half and from 4 to 3 at full. Dropping below 4 brings the maximum back, but not the HP you lost.
+- **HP-maximum drains.** A wight's Life Drain or a vampire's bite: `max-hp reduce 7 --source Life Drain` lowers your maximum until a long rest, and `max-hp clear` ends it early (greater restoration). It works for the sidekick too, and a maximum drained to 0 is death. With exhaustion 4+, the maximum is halved first and the drain comes off after.
+- **Three attuned items at most.** A 4th attuned item is refused, and the message names the three you have, so you can choose which to drop.
+
+**Fixes**
+
+- Massive damage (instant death) now compares with your reduced HP maximum, as the rules say.
+
+**Upgrading on claude.ai:** 8 of the 9 skills changed (all but `diceroll`). Replace all of them together, because they share one validator. Existing saves load as they are; a save already at exhaustion 4 with HP above half is corrected the next time its HP changes.
+
+**Merged**
+
+- Effective HP maximum: exhaustion 4+, HP-max drains, attunement limit ([#24](https://github.com/hammerknife404/solo-dm/pull/24))
+
+[Full diff](https://github.com/hammerknife404/solo-dm/compare/v5.3.0...v5.4.0)
+
 ## [v5.3.0](https://github.com/hammerknife404/solo-dm/releases/tag/v5.3.0) · 2026-12-13
 
 **New**
