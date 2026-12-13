@@ -3,6 +3,34 @@
 Every full release, newest first. Download the zip from the release's page.
 This page is generated from the GitHub releases; do not edit it here.
 
+## [v5.2.0](https://github.com/hammerknife404/solo-dm/releases/tag/v5.2.0) · 2026-12-13
+
+**New**
+
+- **The SRD 5.1 ships with the engine.** No more finding and adding it yourself. Claude Code reads it from `srd/`; on claude.ai, add the 3 files in `claude-ai/srd/` to your Project knowledge. Level-ups now read class tables from these files.
+- **Starter campaign.** *Coldwater Delve*, with Hesk Ironvow, a level 1 hill dwarf Life cleric built from the SRD. Say "start the starter campaign": Claude still asks how you want to level and checks the content boundaries, then opens with the hook. On claude.ai, add the 4 files in `claude-ai/starter/` to the Project first.
+- **Take the lower temp HP pool when you want it.** SRD 5.1 lets you keep your temp HP or take the new grant. `temp 4 --swap` (or `effect add ... --temp-hp 4 --swap`) takes the new one even when it's lower. The default still keeps the higher pool, and the tool now tells you `--swap` exists.
+
+**Fixes**
+
+- SRD tables cleaned up: the Druid and Rogue class tables and the weapons table are whole again. Layout only, no wording changed.
+
+**Under the hood**
+
+- `LICENSE` says `srd/` is CC-BY 4.0 (with the WotC attribution), not MIT.
+
+**Upgrading on claude.ai:** 3 skills changed since v5.1.0 (`importcharacter`, `levelup`, `state`). If you're coming from v5.0.x or earlier, replace all 9. Then add the 3 SRD files to each campaign's Project (they can replace an SRD PDF you added before). Existing saves load as they are.
+
+**Merged**
+
+- Ship the SRD 5.1 text in srd/ ([#13](https://github.com/hammerknife404/solo-dm/pull/13))
+- Add a ready-to-play starter campaign ([#14](https://github.com/hammerknife404/solo-dm/pull/14))
+- Let the player keep a lower temp HP pool (SRD 5.1) ([#15](https://github.com/hammerknife404/solo-dm/pull/15))
+- SRD: fix broken class/weapon tables, stale release notes, license scope ([#16](https://github.com/hammerknife404/solo-dm/pull/16))
+- Add v5.2.0 release highlights ([#17](https://github.com/hammerknife404/solo-dm/pull/17))
+
+[Full diff](https://github.com/hammerknife404/solo-dm/compare/v5.1.0...v5.2.0)
+
 ## [v5.1.0](https://github.com/hammerknife404/solo-dm/releases/tag/v5.1.0) · 2026-12-13
 
 **New**
